@@ -1,5 +1,5 @@
 {% set name = "sagemaker-python-sdk" %}
-{% set version = "3.31.0" %}
+{% set version = "3.32.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/sagemaker/sagemaker-{{ version }}.tar.gz
-  sha256: 2637e7704761ae2eda52730ea5fdabcea6318e7141940f466716b02be633e48c
+  sha256: 55f81a9c957f26ff931cecc557637f98543bb209b03bd71a9dcf754e082102a4
 
 build:
   noarch: python
