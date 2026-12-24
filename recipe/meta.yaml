@@ -1,5 +1,5 @@
 {% set name = "sagemaker-python-sdk" %}
-{% set version = "3.33.0" %}
+{% set version = "3.34.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/sagemaker/sagemaker-{{ version }}.tar.gz
-  sha256: 865b73fab7a21c4c31f7712ac0ae776ef208e466ca7372d54046c8fa3b068440
+  sha256: ef969cf2e80d71335ae89759f236e901b4e298073be992ca6cd4f4f7c3aa88a1
 
 build:
   noarch: python
@@ -16,10 +16,10 @@ build:
 requirements:
   run:
     - python >=3.9
-    - sagemaker-core >=2.30.0,<3.0.0
-    - sagemaker-train >=1.30.0,<2.0.0
-    - sagemaker-serve >=1.30.0,<2.0.0
-    - sagemaker-mlops >=1.30.0,<2.0.0
+    - sagemaker-core >=2.34.0,<3.0.0
+    - sagemaker-train >=1.34.0,<2.0.0
+    - sagemaker-serve >=1.34.0,<2.0.0
+    - sagemaker-mlops >=1.34.0,<2.0.0
 
 test:
   commands:
